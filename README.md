@@ -41,6 +41,7 @@ courses, responsive, and accessible (honors `prefers-reduced-motion`).
 | Java for Developers | [`/java-fundamentals-course/`](https://learnings.varasrinivas.com/java-fundamentals-course/) | [java-fundamentals-course](https://github.com/varasrinivas/java-fundamentals-course) |
 | Python for Java Developers | [`/python-java-course/`](https://learnings.varasrinivas.com/python-java-course/) | — |
 | Spring Boot & Microservices | [`/spring-boot-course/`](https://learnings.varasrinivas.com/spring-boot-course/) | [spring-boot-course](https://github.com/varasrinivas/spring-boot-course) |
+| Full-Stack TypeScript for Java Developers — NestJS & Angular | [`/nestjs-angular-course/`](https://learnings.varasrinivas.com/nestjs-angular-course/) | nestjs-angular |
 | AWS AI-DLC — Method, Engines & Leadership | [`/ai-dlc-course/`](https://learnings.varasrinivas.com/ai-dlc-course/) | [ai-dlc-course](https://github.com/varasrinivas/ai-dlc-course) |
 | AI-DLC for Sprint Teams — Prior Auth Portal | [`/ai-dlc-sprint-teams/`](https://learnings.varasrinivas.com/ai-dlc-sprint-teams/) | [ai-dlc-sprint-teams](https://github.com/varasrinivas/ai-dlc-sprint-teams) |
 | AI-DLC in Practice — The 76-Day Mandate | [`/ai-dlc-practical/`](https://learnings.varasrinivas.com/ai-dlc-practical/) | [ai-dlc-practical](https://github.com/varasrinivas/ai-dlc-practical) (companion lab repo) |
